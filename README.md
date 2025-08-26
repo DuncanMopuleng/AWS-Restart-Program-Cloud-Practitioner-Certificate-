@@ -12,4 +12,12 @@ This repository documents my notes, study resources, and hands-on labs as I expl
 
 ## About the AWS Cloud Practitioner Certification
 
-The AWS Certified Cloud Practitioner is an entry-level certification that validates foundational knowledge of AWS services, cloud concepts, security, pricing, and architecture. It’s perfect for beginners or professionals seeking a high-level understanding of AWS.
+The AWS Certified Cloud Practitioner is an entry-level certification that validates foundational knowledge of AWS services, cloud concepts, databases, linux, networking, security, pricing, and architecture. It’s perfect for beginners or professionals seeking a high-level understanding of AWS.
+
+## Topics I found Interesting
+1. Compute
+2. Networking
+3. Databases
+4. Storage
+5. Security
+6. Python
